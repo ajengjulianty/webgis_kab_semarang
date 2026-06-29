@@ -1,0 +1,1 @@
+var json_BatasKabupaten_2 = {"type":"FeatureCollection","name":"BatasKabupaten_2","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{},"geometry":{"type":"Point","coordinates":[110.496525347865202,-7.334345800140839]}}]}
